@@ -1,0 +1,16 @@
+# Dependensi & hasil build
+node_modules/
+dist/
+
+# Berkas lingkungan & cache
+.env
+.env.*
+*.local
+.vite/
+
+# Berkas sistem & perkakas
+.DS_Store
+Thumbs.db
+.playwright-mcp/
+.codegraph/
+*.log
